@@ -1,0 +1,32 @@
+{
+  "results": [
+    "offline",
+    "thrust",
+    "home",
+    "pause",
+    "continue",
+    "next",
+    "map",
+    "autumn shortcut",
+    "winter shortcut",
+    "rain",
+    "snow",
+    "cloud",
+    "sun",
+    "quality 0",
+    "quality 2",
+    "quality 1",
+    "dusk",
+    "wall hit and reset",
+    "6 tours and all configured locations",
+    "seasonal displays and winter snow retention",
+    "map pins",
+    "west opening, old library and tower steps",
+    "road centrelines, shop recesses, removed sign, gates, dorms, boards, fences, booms, athletics stands and small soccer field",
+    "deck edge independent emission",
+    "no WebGL/JS errors",
+    "no web requests"
+  ],
+  "errors": [],
+  "http": []
+}

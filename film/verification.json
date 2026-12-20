@@ -1,0 +1,101 @@
+{
+  "frames": 2400,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "seconds": 80,
+  "state": {
+    "s": 3875.159421199605,
+    "stage": "雨天",
+    "time": 80,
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "p": [
+      56.5,
+      1045.6109726204909,
+      -76
+    ],
+    "camera": [
+      -1.5707963267948966,
+      -12.566370614359172,
+      0,
+      75
+    ],
+    "events": [
+      {
+        "weather": "snow",
+        "at": 1769.334586902584,
+        "actual": 1769.3678545658963,
+        "time": 117.35000000003946,
+        "position": [
+          11,
+          9,
+          -51
+        ]
+      },
+      {
+        "weather": "rain",
+        "at": 2570.238490471728,
+        "actual": 2570.240428554272,
+        "time": 170.20000000000954,
+        "position": [
+          -225,
+          6.5,
+          -22
+        ]
+      }
+    ],
+    "hold": 5,
+    "done": true,
+    "paused": true,
+    "active": true,
+    "sector": "overview",
+    "sky": {
+      "snow": 0,
+      "rain": 1,
+      "wet": 1,
+      "snowCover": 0.06000000000000005,
+      "cloud": 0.98
+    },
+    "roofMargin": 0.6048179068150532,
+    "margin": 0.18383538211038175,
+    "focusClearance": false
+  },
+  "hidden": [
+    "art_ArtInk001",
+    "DunpinName_0_mesh",
+    "DunpinName_1_mesh",
+    "DunpinName_2_mesh",
+    "grounds_lakeSign001",
+    "grounds_sign001",
+    "HongyiName_0_mesh",
+    "HongyiName_1_mesh",
+    "HongyiName_2_mesh",
+    "old_LibraryLetters001",
+    "Sign_academic_-60_-198_90",
+    "Sign_academic_-211_1545_90",
+    "Sign_dorm_163_-264_270",
+    "Sign_dorm_163_-351_270",
+    "Sign_dorm_390_-333_90",
+    "Sign_dorm_400_-250_90",
+    "Sign_dorm_-103_30_90",
+    "Sign_dorm_-135_77_0",
+    "Sign_dorm_-148_-76_90",
+    "Sign_dorm_-211_485_90",
+    "Sign_dorm_-214_923_90",
+    "Sign_fifthNorth_404_-191_180",
+    "Sign_Roof_1",
+    "Sign_Roof_2",
+    "Sign_Roof_3",
+    "Sign_Roof_4",
+    "Sign_Roof_5",
+    "Sign_Roof_6"
+  ],
+  "gateInscriptions": [
+    "gate_RaisedInk001"
+  ],
+  "errors": []
+}

@@ -1,0 +1,302 @@
+{
+  "quest": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.390954,43.911915&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.388954,43.910915,125.392954,43.912915&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190819/444757"
+  },
+  "lake": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.388122,43.911103&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.386122,43.910103,125.390122,43.912103&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190821/444753"
+  },
+  "library": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.389270,43.910276&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.387270,43.909276,125.391270,43.911276&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190822/444755"
+  },
+  "west": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.384849,43.909557&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.382849,43.908557,125.386849,43.910557&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190824/444748"
+  },
+  "dunpin": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.392091,43.914087&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.390091,43.913087,125.394091,43.915087&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190815/444759"
+  },
+  "hongyi": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.386051,43.910493&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.384051,43.909493,125.388051,43.911493&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190822/444750"
+  },
+  "shangde": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.388819,43.910709&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.386819,43.909709,125.390819,43.911709&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190822/444754"
+  },
+  "rail": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.385547,43.909805&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.383547,43.908805,125.387547,43.910805&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190823/444749"
+  },
+  "housing": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.385590,43.912448&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.383590,43.911448,125.387590,43.913448&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190818/444750"
+  },
+  "librarycourt": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.389291,43.910052&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.387291,43.909052,125.391291,43.911052&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190823/444755"
+  },
+  "old": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.391287,43.912417&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.389287,43.911417,125.393287,43.913417&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190818/444758"
+  },
+  "hall": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.389516,43.909519&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.387516,43.908519,125.391516,43.910519&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190824/444755"
+  },
+  "grove26": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.391448,43.910369&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.389448,43.909369,125.393448,43.911369&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190822/444758"
+  },
+  "five26": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.393379,43.912572&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.391379,43.911572,125.395379,43.913572&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190818/444761"
+  },
+  "six26": {
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?f=json&geometry=125.390718,43.913406&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=125.388718,43.912406,125.392718,43.914406&imageDisplay=1100,800,96&returnGeometry=false",
+    "info": {
+      "OBJECTID": "4582397",
+      "Shape": "Polygon",
+      "DATE (YYYYMMDD)": "20251026",
+      "RESOLUTION (M)": "0.34",
+      "ACCURACY (M)": "8.47",
+      "DESCRIPTION": "LG05",
+      "SOURCE_INFO": "Vivid Advanced",
+      "SOURCE": "Vantor",
+      "SRC_DATE2": "10/26/2025",
+      "MinMapLevel": "12",
+      "MaxMapLevel": "19",
+      "DrawOrder": "80",
+      "BlockName": "DYNAMIC_ESRI_Changchun_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R04"
+    },
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/190816/444757"
+  }
+}

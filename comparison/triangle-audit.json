@@ -1,0 +1,38 @@
+{
+  "cars": 25,
+  "corners": [
+    [
+      -357,
+      -441
+    ],
+    [
+      -404.0362,
+      578.8297
+    ],
+    [
+      839.6585,
+      -441
+    ]
+  ],
+  "triangles": 6,
+  "segments": [
+    {
+      "name": "东环城路",
+      "metres": 1020.91,
+      "samples": 5729,
+      "minTreeCenterFromEdge": 7.59
+    },
+    {
+      "name": "东荣大路",
+      "metres": 1196.66,
+      "samples": 6785,
+      "minTreeCenterFromEdge": 7.6
+    },
+    {
+      "name": "长吉北线",
+      "metres": 1608.36,
+      "samples": 9254,
+      "minTreeCenterFromEdge": 7.59
+    }
+  ]
+}

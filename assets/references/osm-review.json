@@ -1,0 +1,2008 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=125.3822,43.9067,125.3964,43.916",
+  "copyright": "© OpenStreetMap contributors, ODbL 1.0",
+  "campus": 330459515,
+  "fit_rms_m": 7.76,
+  "raw_footprints": 69,
+  "footprint_count": 53,
+  "mapped_count": 33,
+  "buildings": [
+    {
+      "kind": "tower",
+      "name": "教学综合楼",
+      "position": [
+        0,
+        0
+      ],
+      "matched_way": 330363592,
+      "outline": {
+        "centroid": [
+          7.2,
+          6.77
+        ],
+        "bbox_center": [
+          7.2,
+          6.89
+        ],
+        "bbox_size": [
+          74.4,
+          34.74
+        ],
+        "yaw": 1.67,
+        "version": 1,
+        "edited": "2015-02-26T14:42:48Z",
+        "tags": {
+          "building": "yes",
+          "name": "主楼"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330363592,
+          "distance": 9.9
+        },
+        {
+          "way": 330363593,
+          "distance": 36.5
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "library",
+      "name": "新图书馆",
+      "position": [
+        0,
+        32
+      ],
+      "matched_way": 330363593,
+      "outline": {
+        "centroid": [
+          8.09,
+          35.61
+        ],
+        "bbox_center": [
+          7.99,
+          37.3
+        ],
+        "bbox_size": [
+          72.7,
+          26.29
+        ],
+        "yaw": 1.52,
+        "version": 1,
+        "edited": "2015-02-26T14:42:48Z",
+        "tags": {
+          "amenity": "library",
+          "building": "yes",
+          "name": "新图书馆"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330363593,
+          "distance": 8.9
+        },
+        {
+          "way": 330363592,
+          "distance": 26.2
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "international",
+      "name": "第二教学楼",
+      "position": [
+        60,
+        7
+      ],
+      "matched_way": 330363594,
+      "outline": {
+        "centroid": [
+          65.12,
+          7.51
+        ],
+        "bbox_center": [
+          67.4,
+          7.71
+        ],
+        "bbox_size": [
+          85.57,
+          32.9
+        ],
+        "yaw": -88.12,
+        "version": 1,
+        "edited": "2015-02-26T14:42:48Z",
+        "tags": {
+          "building": "yes",
+          "name": "第二教学楼"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330363594,
+          "distance": 5.1
+        },
+        {
+          "way": 330363592,
+          "distance": 52.8
+        },
+        {
+          "way": 330363593,
+          "distance": 59.3
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "gym",
+      "name": "体育馆",
+      "position": [
+        40,
+        -243
+      ],
+      "matched_way": 330457474,
+      "outline": {
+        "centroid": [
+          42.51,
+          -246.08
+        ],
+        "bbox_center": [
+          42.51,
+          -246.08
+        ],
+        "bbox_size": [
+          162.19,
+          29.82
+        ],
+        "yaw": -0.63,
+        "version": 1,
+        "edited": "2015-02-27T03:18:33Z",
+        "tags": {
+          "building": "yes",
+          "leisure": "sports_centre",
+          "name": "体育学院"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330457474,
+          "distance": 4.0
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "art",
+      "name": "美术学院",
+      "position": [
+        1.5,
+        142
+      ],
+      "matched_way": 330366030,
+      "outline": {
+        "centroid": [
+          0.27,
+          143.23
+        ],
+        "bbox_center": [
+          0.27,
+          143.23
+        ],
+        "bbox_size": [
+          57.34,
+          19.55
+        ],
+        "yaw": 0.05,
+        "version": 2,
+        "edited": "2015-02-27T02:39:34Z",
+        "tags": {
+          "building": "yes",
+          "name": "美术学院"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330366030,
+          "distance": 1.7
+        },
+        {
+          "way": 330454919,
+          "distance": 39.8
+        },
+        {
+          "way": 330454175,
+          "distance": 45.8
+        }
+      ],
+      "decision": "参考 OSM 同名轮廓校正位置、长宽和朝向，结合现有通行净距，保留实拍立面"
+    },
+    {
+      "kind": "music",
+      "name": "音乐学院",
+      "position": [
+        60,
+        91
+      ],
+      "matched_way": 330454918,
+      "outline": {
+        "centroid": [
+          62.76,
+          91.91
+        ],
+        "bbox_center": [
+          57.63,
+          90.0
+        ],
+        "bbox_size": [
+          37.55,
+          35.97
+        ],
+        "yaw": -48.88,
+        "version": 1,
+        "edited": "2015-02-27T02:39:34Z",
+        "tags": {
+          "building": "yes",
+          "name": "音乐学院"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330454918,
+          "distance": 2.9
+        },
+        {
+          "way": 330454175,
+          "distance": 36.6
+        },
+        {
+          "way": 330454933,
+          "distance": 64.1
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "hall",
+      "name": "长师会堂",
+      "position": [
+        15,
+        103
+      ],
+      "matched_way": 330454175,
+      "outline": {
+        "centroid": [
+          25.33,
+          102.83
+        ],
+        "bbox_center": [
+          26.33,
+          104.89
+        ],
+        "bbox_size": [
+          57.47,
+          41.95
+        ],
+        "yaw": -48.84,
+        "version": 2,
+        "edited": "2015-02-27T02:39:34Z",
+        "tags": {
+          "building": "yes",
+          "name": "长师礼堂"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330454175,
+          "distance": 10.3
+        },
+        {
+          "way": 330454919,
+          "distance": 35.8
+        },
+        {
+          "way": 330366030,
+          "distance": 42.8
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "lab",
+      "name": "体育学院",
+      "position": [
+        92,
+        -137
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330457875,
+          "distance": 10.9
+        },
+        {
+          "way": 330457878,
+          "distance": 62.7
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "academic",
+      "name": "理科实验楼",
+      "position": [
+        -47,
+        -151
+      ],
+      "matched_way": 330457673,
+      "outline": {
+        "centroid": [
+          -39.8,
+          -147.02
+        ],
+        "bbox_center": [
+          -45.87,
+          -154.38
+        ],
+        "bbox_size": [
+          80.11,
+          41.51
+        ],
+        "yaw": 0.5,
+        "version": 1,
+        "edited": "2015-02-27T03:27:17Z",
+        "tags": {
+          "building": "yes",
+          "name": "理科实验楼"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330457673,
+          "distance": 8.2
+        },
+        {
+          "way": 330457747,
+          "distance": 51.6
+        },
+        {
+          "way": 330457650,
+          "distance": 58.4
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "academic",
+      "name": "第一教学楼",
+      "position": [
+        -60,
+        -198
+      ],
+      "matched_way": 330457650,
+      "outline": {
+        "centroid": [
+          -86.47,
+          -194.05
+        ],
+        "bbox_center": [
+          -80.33,
+          -185.89
+        ],
+        "bbox_size": [
+          70.97,
+          49.36
+        ],
+        "yaw": 0.09,
+        "version": 1,
+        "edited": "2015-02-27T03:26:33Z",
+        "tags": {
+          "building": "yes",
+          "name": "第一教学楼"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330457650,
+          "distance": 26.8
+        },
+        {
+          "way": 330457747,
+          "distance": 36.0
+        },
+        {
+          "way": 330457426,
+          "distance": 53.3
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "academic",
+      "name": "教学楼",
+      "position": [
+        -105,
+        -179
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330457650,
+          "distance": 23.9
+        },
+        {
+          "way": 330457296,
+          "distance": 47.6
+        },
+        {
+          "way": 330459527,
+          "distance": 59.2
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "academic",
+      "name": "教学楼",
+      "position": [
+        -2,
+        -173
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330457747,
+          "distance": 32.7
+        },
+        {
+          "way": 330457673,
+          "distance": 45.9
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "academic",
+      "name": "外国语学院",
+      "position": [
+        169.5,
+        -200.5
+      ],
+      "matched_way": 330457537,
+      "outline": {
+        "centroid": [
+          165.55,
+          -200.95
+        ],
+        "bbox_center": [
+          165.55,
+          -200.95
+        ],
+        "bbox_size": [
+          54.2,
+          19.41
+        ],
+        "yaw": -0.31,
+        "version": 1,
+        "edited": "2015-02-27T03:22:29Z",
+        "tags": {
+          "building": "yes",
+          "name": "外语楼"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330457537,
+          "distance": 4.0
+        },
+        {
+          "way": 330457878,
+          "distance": 37.7
+        },
+        {
+          "way": 330457538,
+          "distance": 48.3
+        }
+      ],
+      "decision": "参考 OSM 同名轮廓校正位置、长宽和朝向，结合现有通行净距，保留实拍立面"
+    },
+    {
+      "kind": "old",
+      "name": "旧图书馆",
+      "position": [
+        225,
+        -185
+      ],
+      "matched_way": 330457538,
+      "outline": {
+        "centroid": [
+          216.41,
+          -189.2
+        ],
+        "bbox_center": [
+          216.45,
+          -189.19
+        ],
+        "bbox_size": [
+          47.6,
+          42.55
+        ],
+        "yaw": -0.1,
+        "version": 2,
+        "edited": "2015-02-27T04:32:52Z",
+        "tags": {
+          "amenity": "library",
+          "building": "yes",
+          "name": "图书馆"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330457538,
+          "distance": 9.6
+        },
+        {
+          "way": 330457537,
+          "distance": 61.6
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "academic",
+      "name": "文科楼",
+      "position": [
+        317,
+        -138
+      ],
+      "matched_way": 330458605,
+      "outline": {
+        "centroid": [
+          306.84,
+          -137.21
+        ],
+        "bbox_center": [
+          306.6,
+          -137.18
+        ],
+        "bbox_size": [
+          103.33,
+          17.95
+        ],
+        "yaw": 1.19,
+        "version": 1,
+        "edited": "2015-02-27T03:44:35Z",
+        "tags": {
+          "building": "yes",
+          "name": "文科楼"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330458605,
+          "distance": 10.2
+        },
+        {
+          "way": 330458698,
+          "distance": 52.0
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "academic",
+      "name": "第三教学楼",
+      "position": [
+        -211,
+        154.5
+      ],
+      "matched_way": 330365912,
+      "outline": {
+        "centroid": [
+          -213.99,
+          153.13
+        ],
+        "bbox_center": [
+          -214.0,
+          153.13
+        ],
+        "bbox_size": [
+          98.07,
+          18.97
+        ],
+        "yaw": -3.92,
+        "version": 1,
+        "edited": "2015-02-26T14:56:02Z",
+        "tags": {
+          "building": "yes",
+          "building:levels": "6",
+          "name": "第三教学楼"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330365912,
+          "distance": 3.3
+        },
+        {
+          "way": 330365914,
+          "distance": 47.6
+        },
+        {
+          "way": 330365911,
+          "distance": 64.2
+        }
+      ],
+      "decision": "参考 OSM 同名轮廓校正位置、长宽和朝向，结合现有通行净距，保留实拍立面"
+    },
+    {
+      "kind": "academic",
+      "name": "文科实验楼",
+      "position": [
+        -92.5,
+        158.8
+      ],
+      "matched_way": 330365917,
+      "outline": {
+        "centroid": [
+          -91.66,
+          158.97
+        ],
+        "bbox_center": [
+          -91.66,
+          158.96
+        ],
+        "bbox_size": [
+          79.77,
+          20.18
+        ],
+        "yaw": -2.73,
+        "version": 1,
+        "edited": "2015-02-26T14:56:02Z",
+        "tags": {
+          "building": "yes",
+          "name": "文科实验楼"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330365917,
+          "distance": 0.9
+        },
+        {
+          "way": 330365918,
+          "distance": 42.8
+        },
+        {
+          "way": 330454170,
+          "distance": 53.5
+        }
+      ],
+      "decision": "参考 OSM 同名轮廓校正位置、长宽和朝向，结合现有通行净距，保留实拍立面"
+    },
+    {
+      "kind": "dorm",
+      "name": "八舍",
+      "position": [
+        -135,
+        77
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330365907,
+          "distance": 14.8
+        },
+        {
+          "way": 330455431,
+          "distance": 49.3
+        },
+        {
+          "way": 330365918,
+          "distance": 50.1
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "dorm",
+      "name": "十二舍",
+      "position": [
+        -103,
+        30
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330455431,
+          "distance": 17.8
+        },
+        {
+          "way": 330455432,
+          "distance": 19.3
+        },
+        {
+          "way": 330457155,
+          "distance": 50.7
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "dorm",
+      "name": "十一舍",
+      "position": [
+        -148,
+        -76
+      ],
+      "matched_way": 330364024,
+      "outline": {
+        "centroid": [
+          -141.61,
+          -55.34
+        ],
+        "bbox_center": [
+          -141.61,
+          -55.34
+        ],
+        "bbox_size": [
+          79.66,
+          15.42
+        ],
+        "yaw": -3.67,
+        "version": 1,
+        "edited": "2015-02-26T14:45:14Z",
+        "tags": {
+          "building": "residential",
+          "name": "学生第十一公寓"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330364024,
+          "distance": 21.6
+        },
+        {
+          "way": 330364386,
+          "distance": 30.6
+        },
+        {
+          "way": 330459854,
+          "distance": 40.6
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "academic",
+      "name": "化学楼",
+      "position": [
+        -148,
+        -35
+      ],
+      "matched_way": 330457155,
+      "outline": {
+        "centroid": [
+          -120.8,
+          -17.51
+        ],
+        "bbox_center": [
+          -124.65,
+          -21.64
+        ],
+        "bbox_size": [
+          56.38,
+          35.74
+        ],
+        "yaw": -1.1,
+        "version": 1,
+        "edited": "2015-02-27T03:11:40Z",
+        "tags": {
+          "building": "yes",
+          "name": "化学学院"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330459854,
+          "distance": 7.6
+        },
+        {
+          "way": 330364024,
+          "distance": 21.3
+        },
+        {
+          "way": 330457155,
+          "distance": 32.3
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "hongyi",
+      "name": "弘毅堂",
+      "position": [
+        -227,
+        -71
+      ],
+      "matched_way": 330363022,
+      "outline": {
+        "centroid": [
+          -229.48,
+          -75.89
+        ],
+        "bbox_center": [
+          -229.48,
+          -75.89
+        ],
+        "bbox_size": [
+          78.05,
+          38.63
+        ],
+        "yaw": 87.82,
+        "version": 2,
+        "edited": "2020-07-19T22:17:51Z",
+        "tags": {
+          "amenity": "restaurant",
+          "building": "yes",
+          "fast_food": "cafeteria",
+          "name": "第三食堂"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330363022,
+          "distance": 5.5
+        },
+        {
+          "way": 330457069,
+          "distance": 61.8
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "dunpin",
+      "name": "敦品阁",
+      "position": [
+        337,
+        -325
+      ],
+      "matched_way": 330458879,
+      "outline": {
+        "centroid": [
+          320.59,
+          -313.57
+        ],
+        "bbox_center": [
+          320.59,
+          -313.31
+        ],
+        "bbox_size": [
+          41.86,
+          22.53
+        ],
+        "yaw": 1.13,
+        "version": 2,
+        "edited": "2020-07-19T22:17:51Z",
+        "tags": {
+          "amenity": "restaurant",
+          "building": "yes",
+          "fast_food": "cafeteria",
+          "name": "第一食堂"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330458880,
+          "distance": 18.4
+        },
+        {
+          "way": 330458879,
+          "distance": 20.0
+        },
+        {
+          "way": 330458887,
+          "distance": 43.7
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "dorm",
+      "name": "十舍",
+      "position": [
+        -211,
+        48.5
+      ],
+      "matched_way": 330365909,
+      "outline": {
+        "centroid": [
+          -214.53,
+          43.84
+        ],
+        "bbox_center": [
+          -214.53,
+          43.84
+        ],
+        "bbox_size": [
+          83.92,
+          15.69
+        ],
+        "yaw": -4.02,
+        "version": 1,
+        "edited": "2015-02-26T14:56:02Z",
+        "tags": {
+          "building": "residential",
+          "name": "学生第十公寓"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330365909,
+          "distance": 5.8
+        },
+        {
+          "way": 330365911,
+          "distance": 42.6
+        }
+      ],
+      "decision": "参考 OSM 同名轮廓校正位置、长宽和朝向，结合现有通行净距，保留实拍立面"
+    },
+    {
+      "kind": "dorm",
+      "name": "九舍",
+      "position": [
+        -214,
+        92.3
+      ],
+      "matched_way": 330365911,
+      "outline": {
+        "centroid": [
+          -217.21,
+          90.6
+        ],
+        "bbox_center": [
+          -217.21,
+          90.6
+        ],
+        "bbox_size": [
+          83.45,
+          16.37
+        ],
+        "yaw": -4.36,
+        "version": 1,
+        "edited": "2015-02-26T14:56:02Z",
+        "tags": {
+          "building": "residential",
+          "name": "学生第九公寓"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330365911,
+          "distance": 3.6
+        },
+        {
+          "way": 330365909,
+          "distance": 48.5
+        },
+        {
+          "way": 330365912,
+          "distance": 60.8
+        }
+      ],
+      "decision": "参考 OSM 同名轮廓校正位置、长宽和朝向，结合现有通行净距，保留实拍立面"
+    },
+    {
+      "kind": "academic",
+      "name": "乒乓球馆",
+      "position": [
+        330,
+        -378
+      ],
+      "matched_way": 330458878,
+      "outline": {
+        "centroid": [
+          324.2,
+          -381.71
+        ],
+        "bbox_center": [
+          324.2,
+          -381.72
+        ],
+        "bbox_size": [
+          39.98,
+          32.78
+        ],
+        "yaw": -88.46,
+        "version": 1,
+        "edited": "2015-02-27T03:55:00Z",
+        "tags": {
+          "building": "yes",
+          "name": "乒乓球馆"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330458878,
+          "distance": 6.9
+        },
+        {
+          "way": 330458880,
+          "distance": 35.9
+        },
+        {
+          "way": 330458886,
+          "distance": 46.3
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "dorm",
+      "name": "一舍",
+      "position": [
+        391,
+        -291
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330458783,
+          "distance": 20.8
+        },
+        {
+          "way": 330458782,
+          "distance": 29.3
+        },
+        {
+          "way": 330458887,
+          "distance": 55.0
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "dorm",
+      "name": "二舍",
+      "position": [
+        390,
+        -333
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330458887,
+          "distance": 17.5
+        },
+        {
+          "way": 330458783,
+          "distance": 28.3
+        },
+        {
+          "way": 330458886,
+          "distance": 53.8
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "dorm",
+      "name": "三舍",
+      "position": [
+        391,
+        -376
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330458886,
+          "distance": 17.7
+        },
+        {
+          "way": 330458887,
+          "distance": 35.2
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "dorm",
+      "name": "四舍",
+      "position": [
+        400,
+        -250
+      ],
+      "matched_way": 330458782,
+      "outline": {
+        "centroid": [
+          392.94,
+          -261.73
+        ],
+        "bbox_center": [
+          392.94,
+          -261.73
+        ],
+        "bbox_size": [
+          75.04,
+          14.82
+        ],
+        "yaw": 1.17,
+        "version": 1,
+        "edited": "2015-02-27T03:52:24Z",
+        "tags": {
+          "building": "residential",
+          "name": "第四学生公寓"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330458782,
+          "distance": 13.7
+        },
+        {
+          "way": 330458773,
+          "distance": 34.1
+        },
+        {
+          "way": 330458774,
+          "distance": 42.7
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "dorm",
+      "name": "六舍",
+      "position": [
+        163,
+        -264
+      ],
+      "matched_way": 330460024,
+      "outline": {
+        "centroid": [
+          197.31,
+          -267.52
+        ],
+        "bbox_center": [
+          197.31,
+          -267.52
+        ],
+        "bbox_size": [
+          92.2,
+          70.46
+        ],
+        "yaw": -0.74,
+        "version": 1,
+        "edited": "2015-02-27T04:14:40Z",
+        "tags": {
+          "building": "residential"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330460024,
+          "distance": 34.5
+        },
+        {
+          "way": 330457537,
+          "distance": 63.1
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "sixEast",
+      "name": "六舍",
+      "position": [
+        251,
+        -264
+      ],
+      "matched_way": 330460024,
+      "outline": {
+        "centroid": [
+          197.31,
+          -267.52
+        ],
+        "bbox_center": [
+          197.31,
+          -267.52
+        ],
+        "bbox_size": [
+          92.2,
+          70.46
+        ],
+        "yaw": -0.74,
+        "version": 1,
+        "edited": "2015-02-27T04:14:40Z",
+        "tags": {
+          "building": "residential"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330460024,
+          "distance": 53.8
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "sixSouth",
+      "name": "六舍",
+      "position": [
+        207,
+        -236
+      ],
+      "matched_way": 330460024,
+      "outline": {
+        "centroid": [
+          197.31,
+          -267.52
+        ],
+        "bbox_center": [
+          197.31,
+          -267.52
+        ],
+        "bbox_size": [
+          92.2,
+          70.46
+        ],
+        "yaw": -0.74,
+        "version": 1,
+        "edited": "2015-02-27T04:14:40Z",
+        "tags": {
+          "building": "residential"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330460024,
+          "distance": 33.0
+        },
+        {
+          "way": 330457538,
+          "distance": 47.7
+        },
+        {
+          "way": 330457537,
+          "distance": 54.3
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "dorm",
+      "name": "七舍",
+      "position": [
+        163,
+        -351
+      ],
+      "matched_way": 330460025,
+      "outline": {
+        "centroid": [
+          197.04,
+          -348.62
+        ],
+        "bbox_center": [
+          197.04,
+          -348.62
+        ],
+        "bbox_size": [
+          93.78,
+          69.17
+        ],
+        "yaw": 0.45,
+        "version": 1,
+        "edited": "2015-02-27T04:14:40Z",
+        "tags": {
+          "building": "residential"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330460025,
+          "distance": 34.1
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "dorm",
+      "name": "七舍",
+      "position": [
+        251,
+        -351
+      ],
+      "matched_way": 330460025,
+      "outline": {
+        "centroid": [
+          197.04,
+          -348.62
+        ],
+        "bbox_center": [
+          197.04,
+          -348.62
+        ],
+        "bbox_size": [
+          93.78,
+          69.17
+        ],
+        "yaw": 0.45,
+        "version": 1,
+        "edited": "2015-02-27T04:14:40Z",
+        "tags": {
+          "building": "residential"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330460025,
+          "distance": 54.0
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "dorm",
+      "name": "七舍",
+      "position": [
+        207,
+        -379
+      ],
+      "matched_way": 330460025,
+      "outline": {
+        "centroid": [
+          197.04,
+          -348.62
+        ],
+        "bbox_center": [
+          197.04,
+          -348.62
+        ],
+        "bbox_size": [
+          93.78,
+          69.17
+        ],
+        "yaw": 0.45,
+        "version": 1,
+        "edited": "2015-02-27T04:14:40Z",
+        "tags": {
+          "building": "residential"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330460025,
+          "distance": 32.0
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "house",
+      "name": "家属区",
+      "position": [
+        -171,
+        -152
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330459527,
+          "distance": 16.5
+        },
+        {
+          "way": 330457296,
+          "distance": 38.9
+        },
+        {
+          "way": 330364386,
+          "distance": 48.9
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "家属区",
+      "position": [
+        -171,
+        -193
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330457296,
+          "distance": 20.2
+        },
+        {
+          "way": 330457295,
+          "distance": 36.7
+        },
+        {
+          "way": 330459527,
+          "distance": 48.1
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "家属区",
+      "position": [
+        -171,
+        -235
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330457295,
+          "distance": 19.3
+        },
+        {
+          "way": 330457292,
+          "distance": 34.8
+        },
+        {
+          "way": 330457296,
+          "distance": 52.5
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "家属区",
+      "position": [
+        -171,
+        -278
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330457292,
+          "distance": 23.6
+        },
+        {
+          "way": 330457425,
+          "distance": 27.8
+        },
+        {
+          "way": 330457295,
+          "distance": 55.0
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "家属区",
+      "position": [
+        -171,
+        -320
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330457425,
+          "distance": 17.0
+        },
+        {
+          "way": 330457424,
+          "distance": 25.6
+        },
+        {
+          "way": 330457292,
+          "distance": 59.1
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "家属区",
+      "position": [
+        -171,
+        -362
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330457424,
+          "distance": 19.9
+        },
+        {
+          "way": 330457423,
+          "distance": 23.6
+        },
+        {
+          "way": 330457425,
+          "distance": 57.8
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "西区楼群",
+      "position": [
+        -304,
+        -91
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330457067,
+          "distance": 23.6
+        },
+        {
+          "way": 330457069,
+          "distance": 28.8
+        },
+        {
+          "way": 330456233,
+          "distance": 64.2
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "西区楼群",
+      "position": [
+        -304,
+        -45
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330456233,
+          "distance": 21.4
+        },
+        {
+          "way": 330457069,
+          "distance": 26.5
+        },
+        {
+          "way": 330456235,
+          "distance": 57.0
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "西区楼群",
+      "position": [
+        -304,
+        0
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330456235,
+          "distance": 15.2
+        },
+        {
+          "way": 330456233,
+          "distance": 31.2
+        },
+        {
+          "way": 330456237,
+          "distance": 60.9
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "西区楼群",
+      "position": [
+        -304,
+        54
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330456237,
+          "distance": 13.0
+        },
+        {
+          "way": 330456235,
+          "distance": 44.3
+        },
+        {
+          "way": 330456231,
+          "distance": 46.8
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "西区楼群",
+      "position": [
+        -304,
+        95
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330456231,
+          "distance": 12.7
+        },
+        {
+          "way": 330456237,
+          "distance": 37.1
+        },
+        {
+          "way": 330456229,
+          "distance": 47.4
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "house",
+      "name": "西区楼群",
+      "position": [
+        -304,
+        137
+      ],
+      "matched_way": null,
+      "outline": null,
+      "nearby": [
+        {
+          "way": 330456229,
+          "distance": 11.5
+        },
+        {
+          "way": 330456231,
+          "distance": 39.6
+        },
+        {
+          "way": 330456227,
+          "distance": 58.7
+        }
+      ],
+      "decision": "名称映射待核，保留既有模型"
+    },
+    {
+      "kind": "fifthNorth",
+      "name": "五舍",
+      "position": [
+        404,
+        -191
+      ],
+      "matched_way": 330458772,
+      "outline": {
+        "centroid": [
+          400.04,
+          -175.48
+        ],
+        "bbox_center": [
+          399.96,
+          -169.05
+        ],
+        "bbox_size": [
+          71.94,
+          59.79
+        ],
+        "yaw": -2.62,
+        "version": 1,
+        "edited": "2015-02-27T03:51:25Z",
+        "tags": {
+          "building": "residential",
+          "name": "第五学生公寓"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330458772,
+          "distance": 16.0
+        },
+        {
+          "way": 330458773,
+          "distance": 36.6
+        },
+        {
+          "way": 330458774,
+          "distance": 42.0
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "fifthWest",
+      "name": "五舍",
+      "position": [
+        388,
+        -160
+      ],
+      "matched_way": 330458772,
+      "outline": {
+        "centroid": [
+          400.04,
+          -175.48
+        ],
+        "bbox_center": [
+          399.96,
+          -169.05
+        ],
+        "bbox_size": [
+          71.94,
+          59.79
+        ],
+        "yaw": -2.62,
+        "version": 1,
+        "edited": "2015-02-27T03:51:25Z",
+        "tags": {
+          "building": "residential",
+          "name": "第五学生公寓"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330458772,
+          "distance": 19.6
+        },
+        {
+          "way": 330458698,
+          "distance": 53.0
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "fifthCorner",
+      "name": "五舍",
+      "position": [
+        398.0,
+        -145
+      ],
+      "matched_way": 330458772,
+      "outline": {
+        "centroid": [
+          400.04,
+          -175.48
+        ],
+        "bbox_center": [
+          399.96,
+          -169.05
+        ],
+        "bbox_size": [
+          71.94,
+          59.79
+        ],
+        "yaw": -2.62,
+        "version": 1,
+        "edited": "2015-02-27T03:51:25Z",
+        "tags": {
+          "building": "residential",
+          "name": "第五学生公寓"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330458772,
+          "distance": 30.5
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "fifthDiag",
+      "name": "五舍",
+      "position": [
+        420,
+        -158
+      ],
+      "matched_way": 330458772,
+      "outline": {
+        "centroid": [
+          400.04,
+          -175.48
+        ],
+        "bbox_center": [
+          399.96,
+          -169.05
+        ],
+        "bbox_size": [
+          71.94,
+          59.79
+        ],
+        "yaw": -2.62,
+        "version": 1,
+        "edited": "2015-02-27T03:51:25Z",
+        "tags": {
+          "building": "residential",
+          "name": "第五学生公寓"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330458772,
+          "distance": 26.5
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    },
+    {
+      "kind": "fifthReturn",
+      "name": "五舍",
+      "position": [
+        434,
+        -179.5
+      ],
+      "matched_way": 330458772,
+      "outline": {
+        "centroid": [
+          400.04,
+          -175.48
+        ],
+        "bbox_center": [
+          399.96,
+          -169.05
+        ],
+        "bbox_size": [
+          71.94,
+          59.79
+        ],
+        "yaw": -2.62,
+        "version": 1,
+        "edited": "2015-02-27T03:51:25Z",
+        "tags": {
+          "building": "residential",
+          "name": "第五学生公寓"
+        }
+      },
+      "nearby": [
+        {
+          "way": 330458772,
+          "distance": 34.2
+        },
+        {
+          "way": 330458774,
+          "distance": 42.5
+        },
+        {
+          "way": 330458773,
+          "distance": 45.6
+        }
+      ],
+      "decision": "轮廓已核对，保留已验收模型或分翼近似"
+    }
+  ],
+  "gate_sidewalks": {
+    "330454932": [
+      [
+        179.7,
+        97.68
+      ],
+      [
+        182.72,
+        45.15
+      ],
+      [
+        191.61,
+        -116.79
+      ]
+    ],
+    "330460594": [
+      [
+        91.83,
+        43.38
+      ],
+      [
+        96.5,
+        42.63
+      ],
+      [
+        158.0,
+        43.83
+      ],
+      [
+        170.4,
+        44.07
+      ],
+      [
+        182.72,
+        45.15
+      ],
+      [
+        190.69,
+        45.85
+      ],
+      [
+        190.61,
+        37.31
+      ]
+    ],
+    "330460626": [
+      [
+        203.56,
+        -111.9
+      ],
+      [
+        200.36,
+        -110.85
+      ],
+      [
+        195.21,
+        -31.03
+      ],
+      [
+        190.61,
+        37.31
+      ]
+    ]
+  },
+  "sports_outlines": {
+    "330361463": [
+      [
+        -114.11,
+        -372.02
+      ],
+      [
+        -117.01,
+        -258.65
+      ],
+      [
+        -49.78,
+        -256.88
+      ],
+      [
+        -46.87,
+        -370.25
+      ],
+      [
+        -114.11,
+        -372.02
+      ]
+    ],
+    "330361464": [
+      [
+        -12.54,
+        -352.21
+      ],
+      [
+        -12.37,
+        -286.33
+      ],
+      [
+        93.71,
+        -286.51
+      ],
+      [
+        93.55,
+        -352.39
+      ],
+      [
+        -12.54,
+        -352.21
+      ]
+    ]
+  }
+}

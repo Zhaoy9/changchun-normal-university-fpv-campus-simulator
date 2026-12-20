@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a20">
+<title>长春师范大学 · 长吉校区 | Campus FPV</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<canvas id="world" aria-label="长春师范大学长吉校区三维飞行场景" tabindex="0"></canvas>
+<div id="loading"><div class="square">FPV</div><strong>长春师范大学 · 长吉校区</strong><span id="loadText">正在加载校园模型…</span></div>
+<div id="flash"></div>
+<header>
+ <div class="brand"><div class="brandIcon" data-i="drone"></div><div><strong>长春师范大学</strong><small>长吉校区 <em></em> CAMPUS FPV</small></div></div>
+ <nav>
+  <button id="manual" class="on"><i data-i="fly"></i>自由飞行</button>
+  <button id="campusStart"><i data-i="route"></i>全校巡游</button>
+  <button id="tour"><i data-i="route"></i>自动观光</button>
+  <button id="settings"><i data-i="sliders"></i>场景设置</button>
+  <button id="home" title="返回初始视角"><i data-i="home"></i>返回首页</button>
+ </nav>
+ <div class="actions">
+  <button id="weather" title="切换天气"><i data-i="sun"></i><span>晴天</span><i data-i="down"></i></button>
+  <button id="day" aria-label="切换昼夜" title="切换昼夜"><i data-i="moon"></i></button>
+  <button id="quality" title="画质设置"><i data-i="monitor"></i><span>高清</span><i data-i="down"></i></button>
+  <button id="full" title="全屏" aria-label="全屏"><i data-i="full"></i></button>
+ </div>
+</header>
+<main id="hud">
+ <div id="heading"><canvas id="compass"></canvas><div id="bearing">000°</div></div>
+ <section class="glass" id="stats">
+  <div class="status"><b class="led"></b><strong id="mode">自由飞行</strong><span id="boost">高速</span><i data-i="signal"></i></div>
+  <div class="metrics">
+   <div><label><i data-i="speed"></i>飞行速度</label><div><strong id="speed">0.0</strong><small>m/s</small></div></div>
+   <div><label><i data-i="alt"></i>飞行高度</label><div><strong id="height">36.0</strong><small>m</small></div></div>
+  </div>
+  <div class="where"><i data-i="pin"></i><span id="area"></span><time id="timer">00:00</time></div>
+ </section>
+ <div id="pins"></div>
+ <div id="reticle"><div></div><b></b><div></div></div>
+ <section class="glass" id="controls">
+  <button class="row" id="collapse"><i data-i="keyboard"></i>飞行控制<i data-i="down"></i></button>
+  <div class="guide">
+   <p><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>前后左右</p>
+   <p><span><kbd>Space</kbd><kbd title="按住 W 时建议用 C 下降，避免浏览器关闭标签页">Ctrl</kbd></span>上升 / 下降</p>
+   <p><span><kbd>Q</kbd><kbd>E</kbd></span>左右偏航</p>
+   <p><span><kbd>Shift</kbd></span>切换高速</p>
+   <p><span><kbd>R</kbd></span>重置位置</p>
+   <p><span><i data-i="mouse"></i> 鼠标</span>控制视角</p>
+  </div>
+ </section>
+ <div id="hint" class="glass"><i data-i="mouse"></i><span>点击画面锁定视角</span><b>·</b><span>拖动环顾四周</span></div>
+ <section class="glass" id="tours">
+  <div class="row"><i data-i="route"></i><span id="tourTitle">观光路线</span> <button id="exitTour">退出观光</button></div>
+  <div class="routeLine"><button id="prev" aria-label="上一条路线">‹</button><select id="routeSelect" aria-label="选择观光路线"></select><button id="next" aria-label="下一条路线">›</button></div>
+  <input type="range" id="progress" min="0" max="1000" value="0" aria-label="路线进度">
+  <div class="row"><button id="pause"></button><span id="distance"></span><select id="rate" aria-label="观光速度"><option value=".5">0.5×</option><option value="1" selected>1.0×</option><option value="1.5">1.5×</option><option value="2">2.0×</option></select></div>
+ </section>
+ <section class="glass" id="mapBox">
+  <canvas id="map"></canvas><div class="mapOverlay"><i data-i="map"></i>长吉校区</div>
+  <button id="enlarge" title="展开地图 · M"><i data-i="expand"></i></button>
+ </section>
+</main>
+<div id="menu" class="glass"></div>
+<section id="panel" class="glass">
+ <div class="row"><i data-i="sliders"></i>场景设置<button id="close" aria-label="关闭设置"><i data-i="close"></i></button></div>
+ <label>视野角度 <output id="viewVal"></output></label>
+ <input id="view" type="range" min="48" max="94" value="65">
+ <label>鼠标灵敏度 <output id="sensitivityVal"></output></label>
+ <input id="sensitivity" type="range" min="30" max="210" value="100">
+ <label>地标名称<input type="checkbox" id="labels" checked></label>
+ <label>季节 · T<select id="season"><option>春 · 新芽</option><option selected>夏 · 柳荫</option><option>秋 · 落叶</option><option>冬 · 积雪</option></select></label>
+ <label>傍晚光照 · B<input type="checkbox" id="dusk"></label>
+ <label>电机音效<input type="checkbox" id="sound"></label>
+ <label>切换起飞点</label><select id="spawn" aria-label="切换起飞点"></select>
+ <p>按 M 打开地图切换地标，按 H 隐藏仪表，按 Esc 释放鼠标。前进时可按 C 下降，避开浏览器关闭标签页的快捷键。校园尺寸与位置根据公开资料估算。</p><p>吉林省红领巾学院 · 长吉北路 655 号，具体楼址及是否共用待核。南门题字按视频近似，西门门面、主楼称谓与广场细节待核。门禁为静态外观示意。栈道走向和店面分段近似，浴池入口暂无可靠点位。</p><p>部分建筑轮廓和入口步道校核数据来自 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>，ODbL。</p>
+</section>
+<div id="toast"></div><button id="restore" aria-label="显示仪表">显示仪表 · H</button>
+<script>
+window.addEventListener('error',e=>{if(!document.getElementById('loading').hidden)document.getElementById('loadText').textContent=e.message||'请使用支持 WebGL 2 的新版浏览器打开'})
+</script>
+<!--BOOT-->
+<script type="module">/*CODE*/</script>
+</body></html>
