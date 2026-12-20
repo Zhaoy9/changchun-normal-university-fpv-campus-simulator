@@ -2,7 +2,7 @@
 
 双击 [index.html](index.html)，在顶部点击 **全校巡游**。可调速、暂停、继续、重播、退出，H 键切换仪表。
 
-[1 分 20 秒无字幕影片 · 南门校名版](https://github.com/Zhaoy9/changchun-normal-university-fpv-campus-simulator/releases/download/v1.0.0/Changji-FPV-80s.mp4) · [最后一镜](comparison/triangle-video.jpg) · [分区和天气触发图](comparison/full-tour-map.png) · [浏览器俯视](comparison/final-nadir.jpg)
+[最后一镜](comparison/triangle-video.jpg) · [分区和天气触发图](comparison/full-tour-map.png) · [浏览器俯视](comparison/final-nadir.jpg)
 
 ## 本轮更改
 
