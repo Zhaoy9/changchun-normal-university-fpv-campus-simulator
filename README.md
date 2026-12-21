@@ -64,3 +64,9 @@
 [Blender 基础场景](source/base.blend) · [精模](models/campus/detail.blend) · [网页 GLB](models/campus/campus.glb) · [原项目参考资料](assets/references/reference.md) · [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 
 在 source 中使用 Blender 5.3 后台执行 build.py、refine.py（参数 -- full detail），再运行 python pack.py。用 python verify_loop.py 校验网页内嵌模型和三条直路。测试需要 Edge、Node 和 Playwright。依次执行 node tour_probe.cjs、node tour_record.cjs - test、node tour_live.cjs、node accept.cjs。路线保存在 campusTour.json。短片使用 node tour_record.cjs <ffmpeg.exe> short，视频检查使用 python verify_take.py <ffmpeg.exe>。
+
+## 许可
+
+- 项目原创代码及其配套文档采用 [MIT 许可证](LICENSE)。
+- Three.js 随附[原许可证](source/vendor/LICENSE)。OpenStreetMap 数据及其衍生数据库遵循 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)，地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
+- Blender 场景、三维模型、纹理、截图和校名标识不在本次 MIT 授权范围内。第三方资料按各自的授权条款使用。
